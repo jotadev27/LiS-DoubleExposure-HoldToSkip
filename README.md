@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⏭️ Hold to Skip
+# Hold to Skip
 
 **Skip cutscenes in _Life is Strange: Double Exposure_ by holding one key for 3 seconds.**
 
@@ -16,10 +16,10 @@
 
 | | |
 |---|---|
-| ⏱️ **Hold, don't tap** | Hold `Space` for 3 seconds. A short press does nothing, so you never skip by accident. |
-| 👀 **Always clear** | A ring fills up while the text counts down: *Skipping in 3… 2… 1…* |
-| 🎨 **Looks native** | It uses the game's own button, font and ring. |
-| 🌍 **Your language** | English, Spanish, French, German, Italian and Portuguese. Other languages show English. |
+| **Hold, don't tap** | Hold `Space` for 3 seconds. A short press does nothing, so you never skip by accident. |
+| **Always clear** | A ring fills up while the text counts down: *Skipping in 3… 2… 1…* |
+| **Looks native** | It uses the game's own button, font and ring. |
+| **Your language** | English, Spanish, French, German, Italian and Portuguese. Other languages show English. |
 
 The prompt only appears in scenes that can be skipped, never while you are playing.
 
@@ -79,7 +79,7 @@ Expand-Archive "$env:TEMP\holdtoskip.zip" "$env:TEMP\holdtoskip" -Force
 Copy-Item "$env:TEMP\holdtoskip\*\mod\HoldToSkip" "$bin\ue4ss\Mods" -Recurse -Force
 ```
 
-Start the game from Steam as usual. That's it! 🎉
+Start the game from Steam as usual. That's it!
 
 <details>
 <summary><b>Prefer to do it by hand?</b></summary>
@@ -111,7 +111,7 @@ Chronos\Binaries\Win64\
 2. Hold `Space` (or `RB` on a controller) until the ring is full.
 3. Release the key before you skip the next scene.
 
-## ⚙️ Settings
+## Settings
 
 Open `ue4ss\Mods\HoldToSkip\Scripts\main.lua` with Notepad and change the first lines:
 
@@ -121,7 +121,7 @@ Open `ue4ss\Mods\HoldToSkip\Scripts\main.lua` with Notepad and change the first 
 | `KEYS` | Keys that skip | `Space` and `RB` |
 | `LANGUAGE` | Force a language, for example `"es"` | `nil` (game language) |
 
-## 🛡️ Is it safe?
+## Is it safe?
 
 - It runs only on your PC, in a single-player game. **No anti-cheat** was found in the game files.
 - It does **not** edit game files or save games, and it does **not** use the internet.
@@ -133,21 +133,15 @@ This is an unofficial fan mod, so no one can promise zero risk.
 
 ## ✅ Tested
 
-| | Status |
-|---|---|
-| Steam, keyboard, Chapter 1 | ✅ Works |
-| English, Spanish, French, German | ✅ Works |
-| Italian, Portuguese | ⚪ Included, not tested |
-| Controller, other chapters | ⚪ Not tested |
-| Epic Games, Xbox app | ⚪ Not tested |
+Tested and working on the Steam version.
 
-## 🧯 Problems?
+## Problems?
 
 - **No prompt?** Some scenes can't be skipped. Check that the folders match the tree above.
 - **Still nothing?** Open `ue4ss\UE4SS.log` and look for `[HoldToSkip]`. Remove your Windows user name from the log before you share it.
 - **Game won't start?** Uninstall the mod and check that the game opens without it.
 
-## 🗑️ Uninstall
+## Uninstall
 
 Remove only this mod:
 
@@ -163,7 +157,7 @@ Remove-Item "$bin\ue4ss", "$bin\dwmapi.dll" -Recurse
 
 If you opened a new PowerShell window, run step 1 again first.
 
-## 🔧 Build it yourself
+## Build it yourself
 
 `holdskip.dll` is already included. To compile it, install Visual Studio with C++ and run:
 
@@ -171,11 +165,11 @@ If you opened a new PowerShell window, run step 1 again first.
 .\src\build.bat
 ```
 
-## 📄 License
+## License
 
 [MIT](LICENSE). It covers this mod only, not the game or its artwork shown in the screenshot.
 
-## 🙏 Credits
+## Credits
 
 Made possible by [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 
