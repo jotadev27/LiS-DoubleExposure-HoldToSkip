@@ -1,0 +1,31 @@
+# Allow-list: everything is ignored unless it is listed here.
+# This keeps save games, full screenshots, logs and game files out of the repo.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/docs/
+!/mod/
+!/src/
+
+# Personal save games (contain the Steam account ID)
+backup-partidas/
+
+# Never publish these, wherever they are
+*.sav
+*.vdf
+*.log
+*.dmp
+*.pdb
+*.obj
+*.lib
+*.exp
+*.zip
+*.pak
+*.ucas
+*.utoc
+*.env
+UE4SS_ObjectDump.txt
+Thumbs.db
+desktop.ini
